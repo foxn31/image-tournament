@@ -1,18 +1,25 @@
-extends Control
+class_name Tournament extends Control
 
 var round_counter:int = 0
 
+var tournament_contestants = {}
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	round_counter += 1
+	setup_tournament(kh_contestants)
+
+func setup_tournament(contestants):
+	round_counter = 1
+	tournament_contestants = contestants
 	generate_bracket(tournament_contestants.keys())
 	update_round_label()
 	display_matchup()
+	
 
 func update_round_label():
 	$RoundLabel.text = "Round %s" % round_counter
 
-var tournament_contestants = {
+var kh_contestants = {
 	"Large Body": LARGE_BODY_KHIII,
 	"Invisible": INVISIBLE_KH,
 	"Defender": DEFENDER_KH,

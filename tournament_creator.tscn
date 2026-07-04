@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://buv8mgwlywj47"]
+
+[ext_resource type="Script" uid="uid://bccxntd52ob8t" path="res://tournament_creator.gd" id="1_7iffp"]
+[ext_resource type="Texture2D" uid="uid://ciiaoeqjdpc6y" path="res://images/304px-Blue_Rhapsody_KH.png" id="2_feas2"]
+
+[node name="TournamentCreator" type="Control" unique_id=891698769]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_7iffp")
+
+[node name="ScrollContainer" type="ScrollContainer" parent="." unique_id=1767139128]
+layout_mode = 1
+anchors_preset = 9
+anchor_bottom = 1.0
+offset_right = 363.0
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ScrollContainer" unique_id=599333073]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="TextureRect" type="TextureRect" parent="ScrollContainer/VBoxContainer" unique_id=27067780]
+visible = false
+layout_mode = 2
+texture = ExtResource("2_feas2")
+expand_mode = 5
+
+[node name="GenerateButton" type="Button" parent="." unique_id=565018558]
+layout_mode = 1
+anchors_preset = 6
+anchor_left = 1.0
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = -325.0
+offset_top = -53.0
+offset_right = -98.0
+offset_bottom = 54.0
+grow_horizontal = 0
+grow_vertical = 2
+text = "Generate Tournament"
+
+[connection signal="pressed" from="GenerateButton" to="." method="_on_generate_button_pressed"]

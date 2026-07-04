@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="image_tournament"
-run/main_scene="uid://b45f7rkot4ad1"
+run/main_scene="uid://d2wr3h2figw4y"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 

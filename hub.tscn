@@ -1,0 +1,23 @@
+[gd_scene format=3 uid="uid://d2wr3h2figw4y"]
+
+[ext_resource type="PackedScene" uid="uid://buv8mgwlywj47" path="res://tournament_creator.tscn" id="1_hjueh"]
+[ext_resource type="Script" uid="uid://bbqwmnoa4oasw" path="res://hub.gd" id="1_w7r13"]
+[ext_resource type="PackedScene" uid="uid://b45f7rkot4ad1" path="res://tournament.tscn" id="2_w7r13"]
+
+[node name="Hub" type="Control" unique_id=198083402]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_w7r13")
+
+[node name="TournamentCreator" parent="." unique_id=891698769 instance=ExtResource("1_hjueh")]
+layout_mode = 1
+
+[node name="Tournament" parent="." unique_id=829010749 instance=ExtResource("2_w7r13")]
+visible = false
+layout_mode = 1
+
+[connection signal="tournament_created" from="TournamentCreator" to="." method="_on_tournament_creator_tournament_created"]

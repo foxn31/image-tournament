@@ -7,7 +7,7 @@
 [sub_resource type="LabelSettings" id="LabelSettings_oumtu"]
 font_size = 36
 
-[node name="Node2D" type="Control" unique_id=829010749]
+[node name="Tournament" type="Control" unique_id=829010749]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
