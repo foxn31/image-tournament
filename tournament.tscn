@@ -1,0 +1,62 @@
+[gd_scene format=3 uid="uid://b45f7rkot4ad1"]
+
+[ext_resource type="Script" uid="uid://cve0ih3uq3sc7" path="res://tournament.gd" id="1_a51n3"]
+[ext_resource type="Texture2D" uid="uid://3hxojr61ixwy" path="res://images/Scar_KHII.png" id="2_kdrxy"]
+[ext_resource type="Texture2D" uid="uid://dq4kt2kaeoqf7" path="res://images/Magnum_Loader_(Red)_KHII.png" id="3_4ncfd"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_oumtu"]
+font_size = 36
+
+[node name="Node2D" type="Control" unique_id=829010749]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+script = ExtResource("1_a51n3")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=621224373]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -402.0
+offset_top = -200.0
+offset_right = 402.0
+offset_bottom = 200.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TextureRect" type="TextureRect" parent="HBoxContainer" unique_id=1588032825]
+custom_minimum_size = Vector2(0, 400)
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("2_kdrxy")
+expand_mode = 3
+
+[node name="TextureRect2" type="TextureRect" parent="HBoxContainer" unique_id=695921494]
+custom_minimum_size = Vector2(0, 400)
+layout_mode = 2
+size_flags_horizontal = 3
+texture = ExtResource("3_4ncfd")
+expand_mode = 3
+
+[node name="RoundLabel" type="Label" parent="." unique_id=1905533578]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = 76.0
+offset_right = 20.0
+offset_bottom = 99.0
+grow_horizontal = 2
+text = "Round label"
+label_settings = SubResource("LabelSettings_oumtu")
+
+[connection signal="gui_input" from="HBoxContainer/TextureRect" to="." method="_on_texture_rect_gui_input"]
+[connection signal="gui_input" from="HBoxContainer/TextureRect2" to="." method="_on_texture_rect_2_gui_input"]
